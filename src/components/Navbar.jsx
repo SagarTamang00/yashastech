@@ -69,6 +69,7 @@ export default function Navbar() {
   return (
     <>
       {/* ── Desktop-only logo (top-left) ── */}
+      {/* ── Desktop-only logo (top-left) ── */}
       <motion.div
         initial={{ opacity: 0, x: -40 }}
         animate={{ opacity: 1, x: 0 }}
@@ -78,9 +79,13 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, "#home")}
-          className="text-[#fbfbfb] font-bold text-2xl tracking-wide"
+          className="block"
         >
-          YASHAS <span className="font-light text-[#c9a84c]">TECH</span>
+          <img
+            src="/final.jpeg"
+            alt="Yashas Tech Logo"
+            className="h-14 w-14 rounded-full object-cover shadow-lg shadow-blue-500/20"
+          />
         </a>
       </motion.div>
 

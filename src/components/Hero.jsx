@@ -70,7 +70,6 @@ export default function Hero() {
 
       {/* Gold Glow */}
       <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-[#c9a84c]/10 blur-[140px] rounded-full" />
-
       <div className="absolute bottom-0 right-0 w-[450px] h-[450px] bg-[#e6d38e]/10 blur-[140px] rounded-full" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 w-full relative z-10">
@@ -133,16 +132,8 @@ export default function Hero() {
 
           {/* RIGHT SIDE */}
           <motion.div
-            initial={{
-              opacity: 0,
-              scale: 0.9,
-              y: 40,
-            }}
-            animate={{
-              opacity: 1,
-              scale: 1,
-              y: 0,
-            }}
+            initial={{ opacity: 0, scale: 0.9, y: 40 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{
               duration: 1,
               delay: 0.4,
@@ -156,9 +147,7 @@ export default function Hero() {
 
               {/* Floating Card */}
               <motion.div
-                animate={{
-                  y: [0, -12, 0],
-                }}
+                animate={{ y: [0, -12, 0] }}
                 transition={{
                   duration: 6,
                   repeat: Infinity,
@@ -173,21 +162,26 @@ export default function Hero() {
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   />
 
-                  {/* Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#051650]/60 via-transparent to-transparent" />
+                  {/* Dark gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#051650]/80 via-[#051650]/20 to-transparent" />
+
+                  {/* Brand Name Overlay */}
+                  <div className="absolute bottom-5 left-5">
+                    <p className="text-white font-black text-2xl tracking-wide leading-none drop-shadow-lg">
+                      YASHAS{" "}
+                      <span className="font-light text-[#c9a84c]">TECH</span>
+                    </p>
+                    <p className="text-white/50 text-xs mt-1 tracking-widest uppercase">
+                      Future-Ready Digital Products
+                    </p>
+                  </div>
                 </div>
               </motion.div>
 
-              {/* Floating Element 1 */}
+              {/* Floating Element */}
               <motion.div
-                animate={{
-                  y: [0, -10, 0],
-                  rotate: [0, 5, 0],
-                }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                }}
+                animate={{ y: [0, -10, 0], rotate: [0, 5, 0] }}
+                transition={{ duration: 5, repeat: Infinity }}
                 className="absolute -top-6 -right-4 px-5 py-4 rounded-2xl backdrop-blur-xl border border-[#c9a84c]/20 bg-[#051650]/60"
               >
                 <Terminal size={24} className="text-[#c9a84c]" />
