@@ -168,7 +168,7 @@ export default function Hero() {
               >
                 <div className="relative overflow-hidden rounded-[24px]">
                   <img
-                    src="/hero-tech.png"
+                    src="/hero-tech.jpeg"
                     alt="Yashas Tech"
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   />

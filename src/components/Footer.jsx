@@ -161,36 +161,6 @@ export default function Footer() {
                 <ArrowRight size={16} />
               </button>
             </div>
-            {/* Social Icons */}
-            <div className="flex items-center space-x-3 pt-2">
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full glassmorphism flex items-center justify-center text-[#fbfbfb]/70 hover:text-[#e6d38e] hover:border-[#c9a84c]/30 hover:bg-[#fbfbfb]/5 transition-all duration-300"
-                aria-label="LinkedIn"
-              >
-                <Linkedin size={16} />
-              </a>
-              <a
-                href="https://github.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full glassmorphism flex items-center justify-center text-[#fbfbfb]/70 hover:text-[#e6d38e] hover:border-[#c9a84c]/30 hover:bg-[#fbfbfb]/5 transition-all duration-300"
-                aria-label="GitHub"
-              >
-                <Github size={16} />
-              </a>
-              <a
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full glassmorphism flex items-center justify-center text-[#fbfbfb]/70 hover:text-[#e6d38e] hover:border-[#c9a84c]/30 hover:bg-[#fbfbfb]/5 transition-all duration-300"
-                aria-label="Twitter"
-              >
-                <Twitter size={16} />
-              </a>
-            </div>
           </div>
         </div>
 
