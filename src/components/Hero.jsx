@@ -192,22 +192,6 @@ export default function Hero() {
               >
                 <Terminal size={24} className="text-[#c9a84c]" />
               </motion.div>
-
-              {/* Floating Element 2 */}
-              <motion.div
-                animate={{
-                  y: [0, 12, 0],
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                }}
-                className="absolute -bottom-6 -left-4 px-5 py-3 rounded-2xl backdrop-blur-xl border border-[#c9a84c]/20 bg-[#051650]/60"
-              >
-                <span className="text-[#e6d38e] font-semibold">
-                  Innovative • Scalable • Secure
-                </span>
-              </motion.div>
             </div>
           </motion.div>
         </div>
